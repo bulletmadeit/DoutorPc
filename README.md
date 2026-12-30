@@ -33,7 +33,7 @@ Sem `-DryRun`, o Windows pede permissão de administrador. Se o SmartScreen ou o
 
 Executar (PowerShell como administrador):
 
-    iex ((irm https://raw.githubusercontent.com/<UTILIZADOR>/<REPOSITORIO>/main/DoutorPC.ps1).TrimStart([char]0xFEFF))
+    iex ((irm https://raw.githubusercontent.com/bulletmadeit/DoutorPc/main/DoutorPC.ps1).TrimStart([char]0xFEFF))
 
 Para atualizar, substitua o ficheiro no GitHub. O comando descarrega a versão mais recente (a cache pode demorar alguns minutos).
 
